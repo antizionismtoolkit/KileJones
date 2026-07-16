@@ -1,0 +1,5 @@
+1. Unzip this package.
+2. Open the extracted folder and upload every file and the assets folder to the same place in the GitHub repository.
+3. Do not upload the ZIP itself.
+4. In GitHub: Settings > Pages > Deploy from a branch > main / root > Save.
+5. Keep the CNAME file. It connects the site to kilebardenjones.com after the IONOS DNS records are pointed to GitHub Pages.

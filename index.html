@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kile Jones</title>
+  <meta name="description" content="Kile Jones — Author. Speaker. Advocate.">
+  <link rel="stylesheet" href="styles.css">
+  <script async src="https://js.stripe.com/v3/buy-button.js"></script>
+</head>
+<body class="is-entering">
+  <div class="arrival arrival-left" aria-hidden="true"></div>
+  <div class="arrival arrival-right" aria-hidden="true"></div>
+  <div class="archive" aria-hidden="true">
+    <figure class="patch p1"><img src="assets/archive-01.webp" alt=""></figure>
+    <figure class="patch p2"><img src="assets/archive-02.webp" alt=""></figure>
+    <figure class="patch p3"><img src="assets/archive-03.webp" alt=""></figure>
+    <figure class="patch p4"><img src="assets/archive-04.webp" alt=""></figure>
+    <figure class="patch p5"><img src="assets/archive-05.webp" alt=""></figure>
+    <figure class="patch p6"><img src="assets/archive-06.webp" alt=""></figure>
+    <figure class="patch p7"><img src="assets/archive-07.webp" alt=""></figure>
+  </div>
+  <svg class="liquid-veil" aria-hidden="true" width="100%" height="100%" preserveAspectRatio="none">
+    <defs>
+      <filter id="liquidWarp" x="-40%" y="-40%" width="180%" height="180%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="2" seed="7" result="noise">
+          <animate attributeName="baseFrequency" dur="8s" values="0.012 0.018;0.018 0.011;0.012 0.018" repeatCount="indefinite" />
+        </feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="34" xChannelSelector="R" yChannelSelector="B">
+          <animate attributeName="scale" dur="5.5s" values="24;42;28;36;24" repeatCount="indefinite" />
+        </feDisplacementMap>
+      </filter>
+      <mask id="revealMask" maskUnits="userSpaceOnUse">
+        <rect width="100%" height="100%" fill="white"/>
+        <g filter="url(#liquidWarp)">
+          <ellipse id="liquid-main" cx="50%" cy="50%" rx="172" ry="132" fill="black"/>
+          <ellipse id="liquid-tail-1" cx="50%" cy="50%" rx="96" ry="70" fill="black" opacity=".98"/>
+          <ellipse id="liquid-tail-2" cx="50%" cy="50%" rx="58" ry="42" fill="black" opacity=".96"/>
+          <circle id="liquid-drop-1" cx="50%" cy="50%" r="21" fill="black" opacity=".94"/>
+          <circle id="liquid-drop-2" cx="50%" cy="50%" r="14" fill="black" opacity=".92"/>
+          <circle id="liquid-drop-3" cx="50%" cy="50%" r="9" fill="black" opacity=".9"/>
+        </g>
+        <g id="pond-ripples" filter="url(#liquidWarp)">
+          <ellipse class="pond-ring" cx="50%" cy="50%" rx="178" ry="136" fill="none" stroke="black" stroke-width="10" opacity="0"/>
+          <ellipse class="pond-ring" cx="50%" cy="50%" rx="178" ry="136" fill="none" stroke="black" stroke-width="10" opacity="0"/>
+          <ellipse class="pond-ring" cx="50%" cy="50%" rx="178" ry="136" fill="none" stroke="black" stroke-width="10" opacity="0"/>
+        </g>
+        <g id="shock-ripple" filter="url(#liquidWarp)" opacity="0">
+          <circle class="shock-ring shock-ring-1" cx="50%" cy="50%" r="18" fill="none" stroke="black" stroke-width="12"/>
+          <circle class="shock-ring shock-ring-2" cx="50%" cy="50%" r="18" fill="none" stroke="black" stroke-width="8"/>
+          <circle class="shock-ring shock-ring-3" cx="50%" cy="50%" r="18" fill="none" stroke="black" stroke-width="5"/>
+          <circle class="shock-core" cx="50%" cy="50%" r="10" fill="black" opacity=".65"/>
+        </g>
+      </mask>
+    </defs>
+    <rect width="100%" height="100%" fill="var(--paper)" mask="url(#revealMask)"/>
+  </svg>
+  <div class="orb" aria-hidden="true"></div>
+
+  <main>
+    <header class="identity">
+      <h1>Kile Jones</h1>
+      <p>Author <span>·</span> Speaker <span>·</span> Advocate.</p>
+    </header>
+
+    <section class="products" aria-label="Products">
+      <article class="product toolkit-product">
+        <div class="product-image"><img src="assets/product-toolkit.webp" alt=""></div>
+        <div class="product-copy toolkit-listings">
+          <div class="product-option">
+            <h2>An Acceptable Hatred:<br>Countering Antizionism<br>Toolkit</h2>
+            <p class="price">$24.99</p>
+            <div class="stripe-wrap">
+              <stripe-buy-button
+                buy-button-id="buy_btn_1TtlucRKhjLy8CcvB4sl8k7d"
+                publishable-key="pk_live_51TOUvlRKhjLy8CcvVESOX1pQTCO8ZlK8ZT84D0wZIYypls5JWaNCd2PO9K79KnaKguzpoW5PXtoygohtHkRp8LQT00La6fDkKh">
+              </stripe-buy-button>
+            </div>
+          </div>
+          <div class="product-option condensed-option">
+            <h2>An Acceptable Hatred:<br>Condensed Version</h2>
+            <p class="price">$9.99</p>
+          </div>
+        </div>
+      </article>
+
+      <a class="product product-link" href="https://theantizionismdetector.netlify.app/" target="_blank" rel="noopener">
+        <div class="product-image detector"><img src="assets/product-detector.webp" alt=""></div>
+        <div class="product-copy">
+          <h2>Antizionism Detector App</h2>
+        </div>
+      </a>
+
+    </section>
+  </main>
+
+  <nav class="pills" aria-label="Primary">
+    <a href="https://kilejones.substack.com/">Substack: Inverted World</a>
+    <a href="https://blogs.timesofisrael.com/author/kile-jones/">Blog at The Times of Israel</a>
+    <a href="https://kilejones-alt.github.io/TheAntizionistGlossary/index.html">The Antizionist Glossary</a>
+    <a href="articles.html">Articles</a>
+    <a href="research.html">Research</a>
+    <a href="educational-material.html">Educational Material</a>
+    <button class="music" type="button" aria-label="Toggle music"><span></span>Music</button>
+  </nav>
+  <audio id="music" preload="auto" loop src="assets/nocturne.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

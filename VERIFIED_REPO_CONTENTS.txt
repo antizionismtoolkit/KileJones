@@ -1,0 +1,36 @@
+Kile Jones Website — Verified Repository Contents
+
+Top level:
+- index.html
+- articles.html
+- research.html
+- educational-material.html
+- styles.css
+- script.js
+- CNAME
+- UPLOAD_INSTRUCTIONS.txt
+- VERIFIED_REPO_CONTENTS.txt
+
+Assets:
+- assets/archive-01.webp
+- assets/archive-02.webp
+- assets/archive-03.webp
+- assets/archive-04.webp
+- assets/archive-05.webp
+- assets/archive-06.webp
+- assets/archive-07.webp
+- assets/nocturne.mp3
+- assets/product-detector.webp
+- assets/product-toolkit.webp
+- assets/toolkit-qr.png
+
+Verification performed:
+- All local HTML/CSS/JS/media references resolve.
+- script.js passes JavaScript syntax checking.
+- CNAME contains kilebardenjones.com.
+- Full-toolkit Stripe buy button is embedded.
+- App, glossary, Substack, and Times of Israel links are present.
+- Articles, Research, and Educational Material pages are present.
+
+Known incomplete external item:
+- The $9.99 condensed toolkit has no checkout URL or Stripe buy-button ID in the supplied project, so its price is displayed but it is not yet purchasable.
